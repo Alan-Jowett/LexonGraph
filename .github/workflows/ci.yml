@@ -177,7 +177,7 @@ jobs:
           : "${AZURE_SUBSCRIPTION_ID:?Set AZURE_SUBSCRIPTION_ID as a repository variable or secret.}"
           : "${AZURE_LOCATION:?Set AZURE_LOCATION as a repository variable or rely on the default.}"
 
-      - uses: Azure/login@a641126d1b8aa4d1fa005f4f92df94a3a4c4c906 # v3.1.0
+      - uses: Azure/login@dd104cccd42cbd608de2c6d3d0c5822097a29b4e # v3.1.1
         if: steps.changes.outputs.run_live_tests == 'true'
         with:
           client-id: ${{ env.AZURE_CLIENT_ID }}
